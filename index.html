@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warawicht's Projects</title>
+  <style>
+    :root { --bg: #0f172a; --card: #1e293b; --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8; }
+    body { font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); margin: 0; padding: 2rem 1rem; }
+    .container { max-width: 900px; margin: 0 auto; }
+    h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+    p.subtitle { color: var(--muted); margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; color: var(--accent); margin: 1.75rem 0 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+    a.card { background: var(--card); padding: 1.25rem; border-radius: 10px; text-decoration: none; color: inherit; border: 1px solid #334155; transition: transform 0.15s, border-color 0.15s; display: block; }
+    a.card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .card-title { font-weight: 600; font-size: 1.05rem; margin-bottom: 0.35rem; }
+    .card-url { font-size: 0.8rem; color: var(--muted); word-break: break-all; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Warawicht's Web Hub</h1>
+    <p class="subtitle">รวมโปรเจกต์ HTML, เกม และสื่อการเรียนรู้</p>
+
+    <h2>Games & Puzzles</h2>
+    <div class="grid">
+      <a class="card" href="https://warawicht.github.io/four-in-line" target="_blank">
+        <div class="card-title">Four in Line</div>
+        <div class="card-url">/four-in-line</div>
+      </a>
+      <a class="card" href="https://warawicht.github.io/quoridor" target="_blank">
+        <div class="card-title">Quoridor</div>
+        <div class="card-url">/quoridor</div>
+      </a>
+      <a class="card" href="https://warawicht.github.io/poly-fit-puzzle" target="_blank">
+        <div class="card-title">Poly Fit Puzzle</div>
+        <div class="card-url">/poly-fit-puzzle</div>
+      </a>
+    </div>
+
+    <h2>Learning & Tools</h2>
+    <div class="grid">
+      <a class="card" href="https://warawicht.github.io/learn-notes" target="_blank">
+        <div class="card-title">Learn Notes</div>
+        <div class="card-url">/learn-notes</div>
+      </a>
+      <a class="card" href="https://warawicht.github.io/phonics-adventure-ep1" target="_blank">
+        <div class="card-title">Phonics Adventure EP1</div>
+        <div class="card-url">/phonics-adventure-ep1</div>
+      </a>
+      <a class="card" href="https://warawicht.github.io/color-wheel" target="_blank">
+        <div class="card-title">Color Wheel</div>
+        <div class="card-url">/color-wheel</div>
+      </a>
+      <a class="card" href="https://github.com/warawicht/color-lab-kids" target="_blank">
+        <div class="card-title">Color Lab Kids (Repo)</div>
+        <div class="card-url">github.com/warawicht/color-lab-kids</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
